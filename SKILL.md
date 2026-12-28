@@ -2,12 +2,12 @@
 name: sems-playbook
 description: >-
   Build a free Strategy Execution Management System (SEMS) module on
-  Semantius. Use for requests to build an SEMS, OKR, strategic planning or KPI
-  tracking system, in any wording. Typical entities: Objectives, Strategic
-  Plans, Departments, Focus Areas, KPI Values, KPIs, Initiatives, Progress
-  Updates, Milestones, Strategy Reviews, KPI Targets. Agent-first system of
-  record: entities, relationships, roles, permissions, rules and business
-  logic, from a data model driven by metadata.
+  Semantius. Use for requests to build an SEMS, strategic initiative tracking,
+  strategic planning or KPI tracking system, in any wording. Typical entities:
+  Objectives, Strategic Plans, Departments, Focus Areas, KPI Values, KPIs,
+  Initiatives, Progress Updates, Milestones, Strategy Reviews, KPI Targets.
+  Agent-first system of record: entities, relationships, roles, permissions,
+  rules and business logic, from a data model driven by metadata.
 ---
 
 # SEMS Playbook
