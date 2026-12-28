@@ -2,7 +2,7 @@
 
 Free Strategy Execution Management System (SEMS) playbook skill: give it to
 Meta Muse, Grok Bot or Claude Code and your agent builds it for you:
-Strategic Objective, Strategic Plan, Focus Area, Initiative, and more.
+Objectives, Strategic Plans, Departments, Focus Areas, and more.
 
 Turn strategy into measurable execution your whole organization can see.
 Your agent builds it as a module on
@@ -14,17 +14,15 @@ records, rules and permissions are yours.
 ## What you get
 
 A working Strategy Execution Management System module. The common setup
-includes Strategic plan and objectives, Strategic initiatives, KPI tracking,
-Progress updates, Initiative milestones, Department plans, Mission, vision
-and values, OKRs.
+includes Strategic plans, KPI tracking, Strategic initiatives, Progress
+updates, Milestones, Strategy reviews, KPI targets by period.
 
-Common setup entities: Strategic Objective, Strategic Plan, Focus Area,
-Initiative, KPI, KPI Actual, KPI Target, Progress Update, Initiative
-Milestone, Department, Core Value, Key Result, OKR Cycle.
+Common setup entities: Objectives, Strategic Plans, Departments, Focus
+Areas, KPI Values, KPIs, Initiatives, Progress Updates, Milestones, Strategy
+Reviews, KPI Targets.
 
-Also available in the questionnaire: Strategy review meetings, Initiative
-teams, Balanced scorecards, Initiative budgets and costs, Strategic risks,
-SWOT analysis, Tags, Corrective actions.
+Also available in the questionnaire: OKRs, Initiative budgets, Strategic
+risks, Decisions, Initiative teams, SWOT analysis, Tags.
 
 We recommend a short questionnaire first, so the setup fits your
 company. Or your agent can implement the common setup. If a module

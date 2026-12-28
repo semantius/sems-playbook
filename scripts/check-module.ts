@@ -20,7 +20,7 @@ import { spawnSync } from "node:child_process";
 
 const MODULE_NAME = "Strategy Execution Management System";
 const MODULE_SLUG = "sems";
-const KEY_ENTITIES: string[] = ["Strategic Objective","Strategic Plan","Focus Area","Initiative","KPI","KPI Actual","KPI Target","Progress Update","Initiative Milestone","Department","Core Value","Key Result","OKR Cycle","Strategy Review","Initiative Team Member","Scorecard","Scorecard Measure","Initiative Budget Line","Initiative Cost","Strategic Risk","SWOT Item","Strategic Analysis","Tag","Corrective Action"];
+const KEY_ENTITIES: string[] = ["Objectives","Strategic Plans","Departments","Focus Areas","KPI Values","KPIs","Initiatives","Progress Updates","Milestones","Strategy Reviews","KPI Targets","Key Results","Key Result Check-ins","OKR Cycles","Initiative Budget Lines","Initiative Costs","Strategic Risks","Decisions","Initiative Team Members","SWOT Analyses","SWOT Items","Tags"];
 
 type Module = { id: number; module_name: string; module_slug: string };
 type Entity = {

@@ -3,11 +3,11 @@ name: sems-playbook
 description: >-
   Build a free Strategy Execution Management System (SEMS) module on
   Semantius. Use for requests to build an SEMS, OKR, strategic planning or KPI
-  tracking system, in any wording. Typical entities: Strategic Objective,
-  Strategic Plan, Focus Area, Initiative, KPI, KPI Actual, KPI Target,
-  Progress Update, Initiative Milestone, Department, Core Value, Key Result,
-  OKR Cycle. Agent-first system of record: entities, relationships, roles,
-  permissions, rules and business logic, from a data model driven by metadata.
+  tracking system, in any wording. Typical entities: Objectives, Strategic
+  Plans, Departments, Focus Areas, KPI Values, KPIs, Initiatives, Progress
+  Updates, Milestones, Strategy Reviews, KPI Targets. Agent-first system of
+  record: entities, relationships, roles, permissions, rules and business
+  logic, from a data model driven by metadata.
 ---
 
 # SEMS Playbook
@@ -27,39 +27,34 @@ against the user's instance.
 
 **Core:**
 
-- Strategic plan and objectives. Entities: Strategic Objective, Strategic
-  Plan, Focus Area.
-- Strategic initiatives. Entities: Initiative.
-- KPI tracking. Entities: KPI, KPI Actual, KPI Target, Strategic Objective.
-  Enums: Unit of Measure.
-- Progress updates. Entities: Progress Update, Initiative, Strategic
-  Objective.
+- Strategic plans. Entities: Objectives, Strategic Plans, Departments, Focus
+  Areas.
+- KPI tracking. Entities: KPI Values, KPIs, Departments, Objectives. Enums:
+  Unit of Measure.
+- Strategic initiatives. Entities: Initiatives, Departments, Objectives.
+- Progress updates. Entities: Progress Updates, Initiatives, Objectives.
 
 **Common:**
 
-- Initiative milestones. Entities: Initiative Milestone, Initiative.
-- Department plans. Entities: Department, Strategic Objective, Strategic
-  Plan.
-- Mission, vision and values. Entities: Core Value, Strategic Plan.
-- OKRs. Entities: Key Result, OKR Cycle, Strategic Objective. Enums: Unit of
-  Measure.
+- Milestones. Entities: Milestones, Initiatives.
+- Strategy reviews. Entities: Strategy Reviews, Strategic Plans. Enums:
+  Meeting Type.
+- KPI targets by period. Entities: KPI Targets, KPI Values, KPIs.
 
 **Also available:**
 
-- Strategy review meetings. Entities: Strategy Review.
-- Initiative teams. Entities: Initiative Team Member, Initiative. Enums:
-  Initiative Role.
-- Balanced scorecards. Entities: Scorecard, Scorecard Measure, KPI, KPI
-  Actual, KPI Target. Enums: Scorecard Perspective.
-- Initiative budgets and costs. Entities: Initiative Budget Line, Initiative
-  Cost, Initiative. Enums: Cost Category.
-- Strategic risks. Entities: Strategic Risk, Strategic Objective. Enums:
-  Risk Category.
-- SWOT analysis. Entities: SWOT Item, Strategic Analysis, Strategic
-  Objective. Enums: Finding Type.
-- Tags. Entities: Tag.
-- Corrective actions. Entities: Corrective Action, KPI, KPI Actual, KPI
-  Target.
+- OKRs. Entities: Key Results, Objectives, Departments, Key Result
+  Check-ins, OKR Cycles. Enums: Unit of Measure.
+- Initiative budgets. Entities: Initiative Budget Lines, Initiative Costs,
+  Initiatives. Enums: Cost Category.
+- Strategic risks. Entities: Strategic Risks, Initiatives, Objectives.
+  Enums: Risk Category.
+- Decisions. Entities: Decisions, Initiatives, Objectives.
+- Initiative teams. Entities: Initiative Team Members, Initiatives. Enums:
+  Team Role.
+- SWOT analysis. Entities: SWOT Analyses, SWOT Items, Objectives, Strategic
+  Plans.
+- Tags. Entities: Tags, Initiatives, KPIs, Objectives.
 
 **On request:**
 
@@ -68,55 +63,48 @@ the user that they exist. Show the whole list when the user wants to see it.
 When the user asks for one, in the initial request or later, build it with
 these entities as the starting point. Reuse the ones the module already has.
 
-- Key result check-ins. Entities: Key Result, Key Result Check-in, OKR
-  Cycle, Strategic Objective.
-- Shared responsibility for objectives. Entities: Objective Contributor,
-  Strategic Objective.
-- Shared objectives across departments. Entities: Department, Objective
-  Contribution, Strategic Objective.
-- Shared reporting periods. Entities: KPI, KPI Actual, KPI Target,
-  Reporting Period.
-- Strategy map. Entities: Objective Link, Strategic Objective.
-- Goal alignment across teams. Entities: Objective Alignment, Strategic
-  Objective.
-- Initiative issues. Entities: Initiative, Initiative Issue.
-- Initiatives supporting several objectives. Entities: Initiative,
-  Initiative Contribution, Strategic Objective.
-- Decision log. Entities: Strategic Decision.
-- Initiative benefits. Entities: Initiative, Initiative Benefit.
-- Initiative dependencies. Entities: Initiative, Initiative Dependency.
-- Initiative proposals. Entities: Initiative, Initiative Proposal.
-- KPI library. Entities: KPI, KPI Definition.
-- KPI values by location, product or other breakdown. Entities: KPI, KPI
-  Actual, KPI Breakdown.
-- KPIs calculated from other KPIs. Entities: KPI, KPI Actual, KPI
-  Component.
-- Programs of initiatives. Entities: Initiative, Strategic Program.
-- Review agendas. Entities: Review Agenda Item, Strategic Objective,
-  Strategy Review.
-- KPI benchmarks. Entities: KPI, KPI Actual, KPI Benchmark.
-- Initiative scoring. Entities: Initiative, Initiative Score, Scoring
-  Criterion.
-- Business cases. Entities: Business Case, Initiative.
-- Capacity planning for initiatives. Entities: Department, Initiative,
-  Staff Allocation, Staff Capacity.
-- External frameworks and standards. Entities: External Framework,
-  Framework Alignment, Framework Requirement, Strategic Objective.
-- Initiative stage gates. Entities: Gate Review, Initiative, Stage Gate.
-- Lessons learned. Entities: Initiative, Lesson Learned.
-- Plan approval. Entities: Plan Approval, Strategic Plan.
-- Plan change requests. Entities: Plan Change Request, Strategic
-  Objective, Strategic Plan.
-- Risk mitigation actions. Entities: Risk Mitigation, Strategic Objective,
-  Strategic Risk.
-- Scenario planning. Entities: Strategic Plan, Strategy Scenario.
-- Several strategy maps. Entities: Objective Link, Strategic Objective,
-  Strategy Map.
-- Stakeholder input. Entities: Stakeholder, Stakeholder Feedback.
-- Stakeholders. Entities: Stakeholder.
-- Strategic assumptions. Entities: Strategic Assumption.
-- Benefit tracking over time. Entities: Benefit Actual, Initiative,
-  Initiative Benefit.
+- Initiative proposals. Entities: Initiative Proposals, Initiatives.
+- Issues. Entities: Initiatives, Issues, Objectives.
+- Corrective actions. Entities: Corrective Actions, KPI Values, KPIs,
+  Objectives.
+- Initiatives that support several goals. Entities: Initiative Goals,
+  Initiatives, Objectives.
+- Reporting periods. Entities: Reporting Periods.
+- Core values. Entities: Core Values.
+- Plan approvals. Entities: Plan Approvals, Strategic Plans.
+- Initiative dependencies. Entities: Initiative Dependencies, Initiatives.
+- Scorecards. Entities: Departments, KPI Values, KPIs, Scorecard KPIs,
+  Scorecards.
+- Benefits tracking. Entities: Benefit Values, Benefits, Initiatives.
+- Review agendas. Entities: Agenda Items, Strategy Reviews.
+- Strategy maps. Entities: Goal Links, Objectives.
+- Initiative prioritization. Entities: Initiative Scores, Initiatives,
+  Scoring Criteria.
+- Business cases. Entities: Business Cases.
+- Goal contributors. Entities: Departments, Goal Contributors, Objectives.
+- Programs. Entities: Initiatives, Programs.
+- Proposal scoring. Entities: Initiative Proposals, Proposal Scores,
+  Scoring Criteria.
+- Calculated KPIs. Entities: KPI Components, KPI Values, KPIs.
+- Goal alignments. Entities: Departments, Goal Alignments, Objectives.
+- KPIs shared by several goals. Entities: Goal KPIs, KPIs, Objectives.
+- Risk mitigation. Entities: Risk Mitigation Actions, Strategic Risks.
+- Stakeholders. Entities: Stakeholders.
+- KPI benchmarks. Entities: KPI Benchmarks, KPIs.
+- Resource allocation. Entities: Departments, Initiatives, Resource
+  Allocations.
+- Stage gates. Entities: Gate Reviews, Initiatives, Stage Gates.
+- Strategic assumptions. Entities: Strategic Assumptions, Strategic Plans.
+- Initiative templates. Entities: Initiative Templates, Initiatives,
+  Milestones, Template Milestones.
+- Plan change requests. Entities: Objectives, Plan Change Requests,
+  Strategic Plans.
+- Portfolio scenarios. Entities: Initiatives, Portfolio Scenarios,
+  Scenario Initiatives.
+- Business case amounts. Entities: Business Case Amounts, Business Cases.
+- Department strategy maps. Entities: Departments, Goal Links, Objectives,
+  Strategic Plans, Strategy Maps.
+- Stakeholder actions. Entities: Stakeholder Actions, Stakeholders.
 
 **Related domains:**
 
@@ -125,20 +113,60 @@ with the entities it shares with this playbook. A shared entity may already
 exist on the instance, also under another name: look for it first and link
 to it.
 
-- Project management (Department)
-- Financial planning and accounting (Department)
-- Enterprise risk management (Department)
-- Employee performance management (Department)
-- Business intelligence
-- Board management
+- Project Management (Departments)
+- Financial Planning and Budgeting (Departments)
+- Employee Performance Management (Departments)
+- Enterprise Risk Management
+- Business Intelligence
+- Board Management
 
 Similar products: AchieveIt, Cascade, ClearPoint Strategy, Spider Impact,
 Perdoo, Profit.co, WorkBoard.
 
 **Notes (modeling facts the build applies):**
 
-- KPI records the last change of its calculation method, with date and
-  reason (SEC guidance on published KPIs).
+- KPIs record when and why their calculation last changed (SEC guidance on
+  key metrics).
+
+**Implementation notes (not part of the build):**
+
+What systems of this kind can do with these entities beyond keeping their
+records, such as exchanging data with another system, the most used first.
+The module works without it, with records entered by hand. A note belongs to
+all the entities it names: when one of them is not built, because the user
+left out its feature or the entity, the note is dropped too. Set none of it
+up during the build, and do not ask about it. Step 5 writes it down for the
+user.
+
+- KPI value import (KPI Values, KPIs): Fetch KPI results on a schedule
+  from spreadsheets, databases and business systems.
+- Initiative sync with project tools (Initiatives, Milestones): Take
+  status, dates and percent complete of initiatives from a project tool such
+  as Jira, Asana or Microsoft Planner.
+- Review meetings in the calendar (Strategy Reviews): Put review meetings
+  into Google Calendar or Outlook and keep the dates the same.
+- AI drafting of the plan (KPIs, Objectives): Propose objectives,
+  initiatives and KPIs from a description or an uploaded strategy document.
+- Progress updates from email (Progress Updates): Let owners enter their
+  update from the email that asks for it.
+- Progress updates from chat (Progress Updates): Let owners enter their
+  progress in Slack or Microsoft Teams and store it with the objective or
+  initiative.
+- AI drafting of progress updates (Progress Updates): Have an AI service
+  draft an owner's update from messages, documents and results.
+- Forecast of results (Initiatives, KPI Values): Calculate from past
+  values whether a KPI or an initiative will reach its target, date or
+  budget.
+- Department sync from the HR system (Departments): Take departments and
+  their heads from the HR system.
+- Meeting transcript processing (Progress Updates): Read transcripts of
+  Microsoft Teams or Zoom meetings with a language model and propose
+  progress updates to the owner.
+- Initiative cost import from accounting (Initiative Costs): Fetch the
+  actual costs of initiatives from the accounting system.
+- Public strategy website (KPI Values, Objectives, Strategic Plans):
+  Publish chosen goals and KPI values on a public web page for residents,
+  donors or partners.
 
 Requirements, checked first in step 1. Nothing is built before
 they are met. Anything missing is offered together, not one
@@ -212,18 +240,16 @@ up front.
    Then ask upfront: "We recommend a short questionnaire first, so the setup
    fits your company. Or we can implement the common setup now." In the same
    message, tell the user what else is possible: "On request we can also add
-   Key result check-ins, Shared responsibility for objectives, Shared
-   objectives across departments, Shared reporting periods, Strategy map and
-   28 more. Just ask if you want to see the full list." This is information,
-   not a question.
+   Initiative proposals, Issues, Corrective actions, Initiatives that
+   support several goals, Reporting periods and 27 more. Just ask if you
+   want to see the full list." This is information, not a question.
 
    If the user chooses the common setup, or gives no preference, include the
-   core features and the common features (Initiative milestones, Department
-   plans, Mission, vision and values, OKRs), and apply any feature choices
-   already named in the request. Also available features (Strategy review
-   meetings, Initiative teams, Balanced scorecards, Initiative budgets and
-   costs, Strategic risks, SWOT analysis, Tags, Corrective actions) are
-   included only when the request or questionnaire chooses them.
+   core features and the common features (Milestones, Strategy reviews, KPI
+   targets by period), and apply any feature choices already named in the
+   request. Also available features (OKRs, Initiative budgets, Strategic
+   risks, Decisions, Initiative teams, SWOT analysis, Tags) are included
+   only when the request or questionnaire chooses them.
 
    If the user chooses the questionnaire, ask which features to include, in
    two messages. The core features are always included and are not listed.
@@ -258,3 +284,20 @@ up front.
    are the headline result and must always be shown. Never omit
    them, paraphrase them, or partially restate them. Never skip
    the verification run that produces them.
+
+   Before that response, write `sems-automations-requirements.md` with the
+   implementation notes whose entities are all in the module now, in the
+   folder you work in, or hand it to the user as a file when there is none.
+   Leave out every note with an entity that was not built. For each one:
+   what has to happen, the entities it works with, how the work is done by
+   hand until then, and what is to be decided (the tool, the connection, how
+   often). Set nothing up and ask nothing. When no note is left, write no
+   file.
+
+   After the counts, tell the user in one sentence where the file is and
+   that the module works without it.
+
+   The user can have any of them set up later, in a separate session, or
+   connect it with a tool such as Zapier. When you are asked to, pick the
+   most direct way the other tool supports: a webhook if it can send its
+   changes, otherwise a schedule for the agent, otherwise a file import.
